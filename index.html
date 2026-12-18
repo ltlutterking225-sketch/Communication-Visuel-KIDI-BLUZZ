@@ -1,68 +1,51 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Écoutez Soldat Oublié, le projet de Kidi Bluzz, sur toutes les plateformes de streaming.">
-  <meta http-equiv="Content-Security-Policy"
-        content="default-src 'self';
-                 img-src 'self' data:;
-                 media-src 'self';
-                 style-src 'self';
-                 script-src 'self';
-                 base-uri 'self';
-                 form-action 'none';">
-
-  <title>KIDI BLUZZ — SOLDAT OUBLIÉ | Streaming</title>
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KIDI BLUZZ — Soldat Oublié</title>
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
-
   <main class="container">
-    <section class="card" aria-label="Plateformes de streaming">
+    <header class="card hero">
       <div class="cover-wrap">
-        <img src="Images/Cover.jpg" alt="Pochette de l'album Soldat Oublié par Kidi Bluzz">
+        <img
+          src="Images/Cover.jpg?v=3"
+          alt="Cover Soldat Oublié - Kidi Bluzz"
+          class="cover-img"
+        />
       </div>
+      <p class="artist">KIDI BLUZZ</p>
+      <h1 class="title">Soldat Oublié</h1>
+      <p class="subtitle">Projet officiel • Écoute &amp; réseaux</p>
+    </header>
 
-      <header class="header-info">
-        <p class="artist">Kidi Bluzz</p>
-        <h1>Soldat Oublié</h1>
-        <p class="subtitle">Sélectionnez votre plateforme d'écoute</p>
-      </header>
-
-      <nav id="platforms-list" class="platforms" aria-label="Liens d'écoute"></nav>
+    <section class="card" aria-label="Plateformes et réseaux">
+      <h2 class="section-title">Écouter &amp; Visiter</h2>
+      <nav id="platforms-list" class="platforms"></nav>
     </section>
 
-    <section class="card" aria-label="Extrait vidéo">
-      <div class="section-title">
-        <span>Extrait • Gbakiss Z 40</span>
-        <span class="section-tag">Teaser</span>
-      </div>
-      <div class="video-box">
-        <video controls preload="metadata" poster="cover.jpg">
-          <source src="Audio/teaser KIDI BLUZZ.mp4" type="video/mp4">
-          Votre navigateur ne supporte pas la lecture vidéo HTML5.
-        </video>
-      </div>
+    <section class="card" aria-label="Teaser officiel">
+      <h2 class="section-title">Teaser</h2>
+      <video
+        class="teaser-video"
+        src="Audio/teaser KIDI BLUZZ.mp4"
+        controls
+        preload="metadata"
+      ></video>
     </section>
 
-    <section class="card" aria-label="Tracklist de l'album">
-      <div class="section-title">
-        <span>Tracklist</span>
-        <span class="section-tag">12 Titres</span>
-      </div>
+    <section class="card" aria-label="Tracklist">
+      <h2 class="section-title">Tracklist</h2>
       <ol id="tracklist" class="tracklist"></ol>
     </section>
 
-    <div class="share-row">
-      <button type="button" id="copy-link" class="btn-copy">Copier le lien</button>
+    <div class="actions">
+      <button id="copy-link" type="button" class="copy-btn">Copier le lien</button>
     </div>
-
-    <footer class="footer">
-      © 2026 Kidi Bluzz — Soldat Oublié. Tous droits réservés.
-    </footer>
   </main>
 
-  <script src="app.js" defer></script>
+  <script src="app.js?v=3" defer></script>
 </body>
 </html>

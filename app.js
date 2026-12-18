@@ -76,7 +76,7 @@
 
       const cta = document.createElement("span");
       cta.className = "play-cta";
-      cta.textContent = item.label || (item.exact ? "Écouter" : "Rechercher");
+      cta.textContent = item.label || "Écouter";
 
       link.append(left, cta);
       fragment.appendChild(link);
