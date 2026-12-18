@@ -289,3 +289,24 @@ body {
   font-weight: 800;
   letter-spacing: 0.14em;
 }
+.hero .brand-np {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 5;
+  opacity: 1 !important;
+  visibility: visible !important;
+  min-width: 52px;
+  height: 34px;
+  padding: 0 12px;
+  margin: 0 auto 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 178, 76, 0.75);
+  background: rgba(11, 14, 11, 0.9);
+  color: #ebd076;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
