@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Écoutez Soldat Oublié, le projet de Kidi Bluzz, sur toutes les plateformes de streaming.">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self';
+                 img-src 'self' data:;
+                 media-src 'self';
+                 style-src 'self';
+                 script-src 'self';
+                 base-uri 'self';
+                 form-action 'none';">
+
+  <title>KIDI BLUZZ — SOLDAT OUBLIÉ | Streaming</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="container">
+    <section class="card" aria-label="Plateformes de streaming">
+      <div class="cover-wrap">
+        <img src="Images/Cover.jpg" alt="Pochette de l'album Soldat Oublié par Kidi Bluzz">
+      </div>
+
+      <header class="header-info">
+        <p class="artist">Kidi Bluzz</p>
+        <h1>Soldat Oublié</h1>
+        <p class="subtitle">Sélectionnez votre plateforme d'écoute</p>
+      </header>
+
+      <nav id="platforms-list" class="platforms" aria-label="Liens d'écoute"></nav>
+    </section>
+
+    <section class="card" aria-label="Extrait vidéo">
+      <div class="section-title">
+        <span>Extrait • Gbakiss Z 40</span>
+        <span class="section-tag">Teaser</span>
+      </div>
+      <div class="video-box">
+        <video controls preload="metadata" poster="cover.jpg">
+          <source src="Audio/teaser KIDI BLUZZ.mp4" type="video/mp4">
+          Votre navigateur ne supporte pas la lecture vidéo HTML5.
+        </video>
+      </div>
+    </section>
+
+    <section class="card" aria-label="Tracklist de l'album">
+      <div class="section-title">
+        <span>Tracklist</span>
+        <span class="section-tag">12 Titres</span>
+      </div>
+      <ol id="tracklist" class="tracklist"></ol>
+    </section>
+
+    <div class="share-row">
+      <button type="button" id="copy-link" class="btn-copy">Copier le lien</button>
+    </div>
+
+    <footer class="footer">
+      © 2026 Kidi Bluzz — Soldat Oublié. Tous droits réservés.
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
