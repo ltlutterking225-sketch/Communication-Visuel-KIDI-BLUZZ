@@ -272,3 +272,20 @@ body {
     font-size: 1.45rem;
   }
 }
+.brand-np {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  height: 30px;
+  padding: 0 10px;
+  margin-bottom: 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 178, 76, 0.55);
+  background: rgba(212, 178, 76, 0.14);
+  color: var(--accent-hover);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
