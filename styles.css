@@ -66,12 +66,21 @@ body::before {
   text-align: center;
 }
 
+.container {
+  width: 100%;
+  max-width: 460px; /* au lieu de 540px pour un rendu plus compact */
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
 .cover-wrap {
   width: 100%;
+  max-width: 300px; /* taille réduite de la cover (ex. 260px à 340px) */
   aspect-ratio: 1 / 1;
+  margin: 0 auto 16px;
   border-radius: 12px;
   overflow: hidden;
-  margin-bottom: 16px;
   border: 1px solid var(--card-border);
 }
 
@@ -239,5 +248,13 @@ body::before {
 @media (max-width: 520px) {
   body {
     background-attachment: scroll;
+  }
+
+  .cover-wrap {
+    max-width: 240px;
+  }
+
+  .title {
+    font-size: 1.55rem;
   }
 }
