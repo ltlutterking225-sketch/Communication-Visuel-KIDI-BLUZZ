@@ -74,21 +74,21 @@ body::before {
   gap: 16px;
 }
 
+/* Forcer la réduction de la cover */
+.hero .cover-wrap,
 .cover-wrap {
-  width: 100%;
-  max-width: 300px; /* taille réduite de la cover (ex. 260px à 340px) */
+  width: 220px !important;
+  max-width: 220px !important;
+  height: auto !important;
   aspect-ratio: 1 / 1;
-  margin: 0 auto 16px;
-  border-radius: 12px;
-  overflow: hidden;
-  border: 1px solid var(--card-border);
+  margin: 0 auto 14px !important;
 }
 
+.hero .cover-img,
 .cover-img {
-  width: 100%;
-  height: 100%;
+  width: 100% !important;
+  height: 100% !important;
   object-fit: cover;
-  display: block;
 }
 
 .artist {
