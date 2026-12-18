@@ -3,16 +3,17 @@
 
   const QUERY = encodeURIComponent("Kidi Bluzz Soldat Oublié");
 
-  // EMPLACEMENT DES LIENS : modifie `url` ici (https:// uniquement)
   const PLATFORMS = Object.freeze([
-    { name: "Spotify", color: "#1DB954", url: `https://open.spotify.com/search/${QUERY}`, exact: false },
-    { name: "Apple Music", color: "#FA243C", url: `https://music.apple.com/search?term=${QUERY}`, exact: false },
-    { name: "Boomplay", color: "#00D5C8", url: `https://www.boomplay.com/search/default/${QUERY}`, exact: false },
-    { name: "Audiomack", color: "#FFA200", url: `https://audiomack.com/search?q=${QUERY}`, exact: false },
-    { name: "Deezer", color: "#A238FF", url: `https://www.deezer.com/search/${QUERY}`, exact: false },
-    { name: "YouTube Music", color: "#FF0000", url: `https://music.youtube.com/search?q=${QUERY}`, exact: false },
-    { name: "Tidal", color: "#FFFFFF", url: `https://tidal.com/search?q=${QUERY}`, exact: false },
-    { name: "Amazon Music", color: "#00A8E1", url: `https://music.amazon.com/search/${QUERY}`, exact: false }
+    { name: "Spotify", color: "#1DB954", url: `https://open.spotify.com/search/${QUERY}`, label: "Écouter" },
+    { name: "Apple Music", color: "#FA243C", url: `https://music.apple.com/search?term=${QUERY}`, label: "Écouter" },
+    { name: "Boomplay", color: "#00D5C8", url: `https://www.boomplay.com/search/default/${QUERY}`, label: "Écouter" },
+    { name: "Audiomack", color: "#FFA200", url: `https://audiomack.com/search?q=${QUERY}`, label: "Écouter" },
+    { name: "Deezer", color: "#A238FF", url: `https://www.deezer.com/search/${QUERY}`, label: "Écouter" },
+    { name: "YouTube Music", color: "#FF0000", url: `https://music.youtube.com/search?q=${QUERY}`, label: "Écouter" },
+    { name: "Tidal", color: "#FFFFFF", url: `https://tidal.com/search?q=${QUERY}`, label: "Écouter" },
+    { name: "Amazon Music", color: "#00A8E1", url: `https://music.amazon.com/search/${QUERY}`, label: "Écouter" },
+    { name: "Instagram", color: "#E1306C", url: "https://www.instagram.com/explore/search/keyword/?q=Kidi%20Bluzz", label: "Visiter" },
+    { name: "TikTok", color: "#FE2C55", url: "https://www.tiktok.com/search?q=Kidi%20Bluzz%20Soldat%20Oubli%C3%A9", label: "Visiter" }
   ]);
 
   const TRACKS = Object.freeze([
@@ -64,13 +65,19 @@
       badge.style.backgroundColor = isSafeHexColor(item.color) ? item.color : "#D4B24C";
 
       const name = document.createElement("span");
+      name.className = "platform-name";
       name.textContent = item.name;
+
+      const urlText = document.createElement("small");
+      urlText.className = "platform-url";
+      urlText.textContent = item.url.replace(/^https?:\/\//, "");
+
+      left.append(badge, name, urlText);
 
       const cta = document.createElement("span");
       cta.className = "play-cta";
-      cta.textContent = item.exact ? "Écouter" : "Rechercher";
+      cta.textContent = item.label || (item.exact ? "Écouter" : "Rechercher");
 
-      left.append(badge, name);
       link.append(left, cta);
       fragment.appendChild(link);
     }
